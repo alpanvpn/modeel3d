@@ -1,0 +1,8 @@
+{
+  "name": "Mercedes-Benz E-Class W212",
+  "description": "Интерактивный 3D-салон Mercedes-Benz E-Class W212 на ночной улице с пультом СГУ K-13, пневмоподвеской ALPAN PREMIUM и стробоскопами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
